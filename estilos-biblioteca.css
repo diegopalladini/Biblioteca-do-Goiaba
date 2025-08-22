@@ -1,0 +1,367 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap');
+
+/* Mobile first */
+
+/*  
+    Phones: 320 to 480px  
+    Tablets: 481 to 768px
+    Laptops: 769 to 1024px
+    Desktops: 1025 to 1200px
+    Larger Screens/TVs: +1201px
+*/    
+
+:root {
+    --cor-texto: #DDF2FD;
+    --cor-fundo: #164863;
+    --cor-clara: #9BBEC8;
+    --cor-escura: #427D9D;
+
+    
+    --fonte-primaria: "Roboto Slab", serif;
+    --fonte-secundaria: "Montserrat", sans-serif;
+    --fonte-terciaria: "Krona One", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    margin: auto;
+    background-color: var(--cor-clara);
+    color:var(--cor-fundo);
+    font-size: 1em;
+}
+
+header.cabecalho {
+    text-align: center;
+    padding: 5%;
+}
+
+.imagem-cabecalho {
+    padding-top: 20px;
+}
+
+h1.titulo {
+    font-family: var(--fonte-primaria);
+    font-size: 3em;
+    font-weight: 800;
+}
+
+p.subtitulo {
+    font-family: var(--fonte-secundaria);
+    font-weight: 500;
+    font-size: 0.9em;
+    padding-top: 10px;
+}
+
+nav.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+nav > a.menu-link {
+    text-decoration: none;
+    font-family: var(--fonte-secundaria);
+    font-weight: 600;
+    background-color: var(--cor-escura);
+    color: var(--cor-texto);
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 1em;
+}
+
+nav > a.menu-link:hover {
+    background-color: var(--cor-fundo);
+
+}
+
+main.livros {
+    padding: 0 5%;
+}
+
+.titulo-secao {
+    font-family: var(--fonte-primaria);
+    font-size: 1.4em;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    padding-top: 40px;
+}
+
+.livro-box {
+    display: grid;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 90%;
+    margin: 20px auto;
+}
+
+.livro-capa {
+    grid-column: 1 / 2;
+    grid-row: 1 / 4;
+    box-shadow: 2px 1px 10px rgba(0, 0, 0, 0.637);
+    width: 140px;
+
+}
+
+.livro-titulo {
+    grid-column: 2 / 5;
+    grid-row: 1 / 2;
+    font-family: var(--fonte-primaria);
+    font-size: 1.1em;
+    color: var(--cor-fundo);
+    font-weight: bold;
+    margin-left:10px;
+    width: 100%
+
+}
+
+.livro-autor {
+    grid-column: 2 / 5;
+    grid-row: 2 / 3;
+    font-family: var(--fonte-primaria);
+    font-size: 0.7em;
+    font-weight: bold;
+    line-height: 1.5em;
+    color: var(--cor-fundo);
+    margin-left: 10px;
+}
+
+.livro-btn {
+    grid-row: 3 / 4;
+    grid-column: 2 / 3;
+    margin-left:10px;
+    border: none;
+    background-color: var(--cor-fundo);
+    font-family: var(--fonte-secundaria);
+    color: var(--cor-texto);
+    font-size: 0.8em;
+    height: 40px;
+    width: 100px;
+    font-weight: bold;
+    align-self: flex-end;
+}
+
+button > a {
+    text-decoration: none;
+    color: var(--cor-texto);
+}
+
+.livro-comentario {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 4;
+    grid-row-end: 5;
+
+    font-family: var(--fonte-secundaria);
+    font-size: 1em;
+    font-weight: 600;
+    padding-top: 30px; ;
+    line-height: 1.5em;
+    color: var(--cor-fundo);
+}
+
+.rodape {
+    background-color: var(--cor-fundo);
+    color: var(--cor-clara);
+
+}
+
+.rodape {
+    background-color: var(--cor-escura);
+    color: var(--cor-clara);
+}
+
+.rodape-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px 10px 0 10px;
+    
+}
+
+.rodape-menu > a {
+    text-decoration: none;
+    font-size: 0.8em;
+    font-weight: 600;
+    font-family: var(--fonte-secundaria);
+    color: var(--cor-texto);
+    text-align: center;
+    background-color: var(--cor-fundo);
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+.rodape-menu > a:hover {
+    color: var(--cor-texto);
+}
+
+.rodape-assinatura {
+    text-align: center;
+    font-size: 0.8em;
+    font-weight: normal;
+    font-family: var(--fonte-secundaria);
+    color: var(--cor-texto);
+    padding: 20px;
+}
+
+/*
+Phones: 320 to 480px  
+Tablets: 481 to 768px
+Laptops: 769 to 1024px
+Desktops: 1025 to 1200px
+Larger Screens/TVs: +1201px
+*/
+
+/* TABLETS */
+@media screen and (min-width: 630px) and (max-width: 768px) {
+    .livro-titulo {
+        font-size: 1.4em;
+    }
+
+    .livro-autor {
+        font-size: 1em;
+    }
+
+    .livro-btn {
+        font-size: 1em;
+
+
+    }
+
+}
+
+/* LAPTOPS */
+@media screen and (min-width: 769px)  and (max-width: 1024px) {
+
+    
+    main.livros {
+        width: 80vw;
+        margin: auto;
+        border-radius: 20px;
+    }
+
+    .titulo-secao {
+        font-family: var(--fonte-primaria);
+        font-size: 1.6em;
+        margin-left: 35px;
+    }
+
+    .livro-titulo {
+        font-size: 1.4em;
+        margin-left: 0;
+    }
+
+    .livro-autor {
+        font-size: 1em;
+        margin-left: 0;
+    }
+
+    .livro-btn {
+        font-size: 1em;
+        margin-left: 0;
+    }
+    
+    .rodape-menu > a {
+        font-size: 1em;
+        padding: 10px 15px;
+        border-radius: 10px;
+    }
+
+}
+
+/* DESKTOPS */
+@media screen and (min-width: 1025px) and (max-width: 1200px) {
+    
+    main.livros {
+        width: 80vw;
+        margin: auto;
+}
+
+    .titulo-secao {
+        font-family: var(--fonte-primaria);
+        margin-left: 40px;
+        font-size: 2em;
+}
+
+    .livro-titulo {
+        font-size: 1.5em;
+        margin-left: 0;
+    }
+
+    .livro-autor {
+        font-size: 1em;
+        margin-left: 0;
+    }
+
+    .livro-btn {
+        font-size: 1em;
+        margin-left: 0;
+    }
+
+    .rodape-menu > a {
+        font-size: 1em;
+        padding: 10px 15px;
+        border-radius: 10px;
+    }
+
+}
+
+/* TVS */
+@media screen and (min-width: 1201px) {
+    main.livros {
+        width: 60vw;
+        margin: auto;
+}
+
+    .titulo-secao {
+        font-family: var(--fonte-primaria);
+        margin-left: 55px;
+        font-size: 2.5em;
+}
+    .livro-titulo {
+        font-size: 2em;
+        margin-left: 0;
+    }
+
+    .livro-autor {
+        font-size: 1.4em;
+        margin-left: 0;
+    }
+
+    .livro-btn {
+        margin-left: 0;
+        font-size: 1.2em;
+        height: 45px;
+        width: 120px;
+        align-self: flex-end;
+    }
+
+    .livro-comentario {
+        font-size: 1.2em;
+    }
+
+    p.livro-comentario > img {
+        padding-right: 5px;
+    }
+
+    .rodape-menu > a {
+        font-size: 1em;
+        padding: 10px 15px;
+        border-radius: 10px;
+    }
+
+    .rodape-assinatura {
+        font-size: 1em;
+
+    }
+
+}
